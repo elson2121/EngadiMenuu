@@ -6,7 +6,12 @@ function State() {
 setState(10); };
   return (
     <div>
-      
+       <p className="text-lg text-gray-700">Current Count Value (from useState):</p> 
+       <span>{state}</span>
+       <button
+
+        onClick={setCounttoten}>Set Count to 10
+       </button>
     </div>
   )
 }
